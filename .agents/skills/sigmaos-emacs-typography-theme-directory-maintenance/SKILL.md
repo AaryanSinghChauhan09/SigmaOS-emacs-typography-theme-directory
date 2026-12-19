@@ -1,6 +1,6 @@
 ---
 name: sigmaos-emacs-typography-theme-directory-maintenance
-description: Maintain SigmaOS-emacs-typography-theme-directory (system): No GitHub description is set; component scope remains unclassified.
+description: "Maintain SigmaOS-emacs-typography-theme-directory (system): No GitHub description is set; component scope remains unclassified."
 ---
 
 # SigmaOS-emacs-typography-theme-directory Maintenance & Parity Skill
